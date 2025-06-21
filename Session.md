@@ -1,1 +1,2 @@
-En quoi pourrai-je vous aider ❤️‍🩹🍒?
+Bienvenue ! ❤️‍🩹🍒
+Nous sommes ravis de vous accueillir ici. N'hésitez pas à poser vos questions, à partager vos idées ou à demander de l'aide : nous sommes là pour vous accompagner à chaque étape. Belle expérience parmi nous !
